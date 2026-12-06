@@ -12,7 +12,9 @@ This tutorial outlines the process of creating users in Entra ID.<br />
 <p>
 
 
-Created new user Chris Wright, Eliza Smith, Rose Johnson, and Liz Sanchez also changed name from Lexurious Nails to LEX Bank Lab.
+### Users Created
+
+Created four user accounts: Chris Wright, Eliza Smith, Rose Johnson, and Liz Sanchez. Also updated the organization's display name from Lexurious Nails to LEX Bank Lab.
 
 
 
